@@ -5,6 +5,7 @@
 
 ```
 $ zrc build
+$ zrc watch
 ```
 
 ## manager
