@@ -4,6 +4,8 @@
 ## usage
 
 ```
+$ zrc install
+$ zrc update
 $ zrc build
 $ zrc watch
 ```
