@@ -41,7 +41,7 @@ functions
 
 ---
 
-* jinja2 プラグインの開発
+* jinja2 マクロの開発: http://jinja.pocoo.org/docs/2.9/templates/#macros
   * includes
 * plugin type
   * local
