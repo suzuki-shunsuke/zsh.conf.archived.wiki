@@ -53,3 +53,4 @@ functions
 * 自動ビルド
 * install
 * update
+* jinja2の設定
