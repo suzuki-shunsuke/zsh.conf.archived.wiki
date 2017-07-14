@@ -38,3 +38,18 @@ pyenv.zprofile
 bin
 functions
 ```
+
+---
+
+* jinja2 プラグインの開発
+  * includes
+* plugin type
+  * local
+  * git
+  * root_dir
+* 依存関係管理
+  * プラグイン側と呼び出し側両方で管理可能
+* シェルの種類によって条件分岐
+* 自動ビルド
+* install
+* update
